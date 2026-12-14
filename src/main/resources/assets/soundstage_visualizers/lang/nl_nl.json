@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-wand",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Vuurtoren",
+  "gui.soundstage_visualizers.scene.aurora": "Aurora",
+  "gui.soundstage_visualizers.scene.campfire": "Kampvuur",
+  "gui.soundstage_visualizers.scene.rain": "Regenachtig raam",
+  "gui.soundstage_visualizers.scene.city": "Stadslichten",
+  "gui.soundstage_visualizers.scene.drive": "Nachtrit",
+  "gui.soundstage_visualizers.scene.route": "Sterrenroute",
+  "gui.soundstage_visualizers.scene.fireworks": "Vuurwerk",
+  "gui.soundstage_visualizers.scene.lanterns": "Lantaarns",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunnel",
+  "gui.soundstage_visualizers.scene.ridges": "Bergruggen",
+  "gui.soundstage_visualizers.scene.scope": "Vectorscoop",
+  "gui.soundstage_visualizers.scene.osc": "Oscilloscoop",
+  "gui.soundstage_visualizers.scene.fall": "Waterval"
+}

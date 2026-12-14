@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Німб",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-стіна",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Маяк",
+  "gui.soundstage_visualizers.scene.aurora": "Полярне сяйво",
+  "gui.soundstage_visualizers.scene.campfire": "Вогнище",
+  "gui.soundstage_visualizers.scene.rain": "Дощ за вікном",
+  "gui.soundstage_visualizers.scene.city": "Вогні міста",
+  "gui.soundstage_visualizers.scene.drive": "Нічна поїздка",
+  "gui.soundstage_visualizers.scene.route": "Зоряний маршрут",
+  "gui.soundstage_visualizers.scene.fireworks": "Феєрверк",
+  "gui.soundstage_visualizers.scene.lanterns": "Ліхтарики",
+  "gui.soundstage_visualizers.scene.tunnel": "Тунель",
+  "gui.soundstage_visualizers.scene.ridges": "Хребти",
+  "gui.soundstage_visualizers.scene.scope": "Векторскоп",
+  "gui.soundstage_visualizers.scene.osc": "Осцилограф",
+  "gui.soundstage_visualizers.scene.fall": "Водоспад"
+}

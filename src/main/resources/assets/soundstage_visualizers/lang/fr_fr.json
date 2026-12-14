@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "Mur de LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Phare",
+  "gui.soundstage_visualizers.scene.aurora": "Aurore boréale",
+  "gui.soundstage_visualizers.scene.campfire": "Feu de camp",
+  "gui.soundstage_visualizers.scene.rain": "Fenêtre sous la pluie",
+  "gui.soundstage_visualizers.scene.city": "Lumières de la ville",
+  "gui.soundstage_visualizers.scene.drive": "Route de nuit",
+  "gui.soundstage_visualizers.scene.route": "Route des étoiles",
+  "gui.soundstage_visualizers.scene.fireworks": "Feux d'artifice",
+  "gui.soundstage_visualizers.scene.lanterns": "Lanternes",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunnel",
+  "gui.soundstage_visualizers.scene.ridges": "Crêtes",
+  "gui.soundstage_visualizers.scene.scope": "Vectorscope",
+  "gui.soundstage_visualizers.scene.osc": "Oscilloscope",
+  "gui.soundstage_visualizers.scene.fall": "Cascade"
+}

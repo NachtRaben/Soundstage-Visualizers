@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Hale",
+  "gui.soundstage_visualizers.scene.led_wall": "LED Duvar",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Deniz Feneri",
+  "gui.soundstage_visualizers.scene.aurora": "Kutup Işıkları",
+  "gui.soundstage_visualizers.scene.campfire": "Kamp Ateşi",
+  "gui.soundstage_visualizers.scene.rain": "Yağmurlu Cam",
+  "gui.soundstage_visualizers.scene.city": "Şehir Işıkları",
+  "gui.soundstage_visualizers.scene.drive": "Gece Sürüşü",
+  "gui.soundstage_visualizers.scene.route": "Yıldız Rotası",
+  "gui.soundstage_visualizers.scene.fireworks": "Havai Fişekler",
+  "gui.soundstage_visualizers.scene.lanterns": "Fenerler",
+  "gui.soundstage_visualizers.scene.tunnel": "Tünel",
+  "gui.soundstage_visualizers.scene.ridges": "Sırtlar",
+  "gui.soundstage_visualizers.scene.scope": "Vektörskop",
+  "gui.soundstage_visualizers.scene.osc": "Osiloskop",
+  "gui.soundstage_visualizers.scene.fall": "Şelale"
+}

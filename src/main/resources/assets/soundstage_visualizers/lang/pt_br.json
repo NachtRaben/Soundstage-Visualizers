@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "Parede de LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Farol",
+  "gui.soundstage_visualizers.scene.aurora": "Aurora",
+  "gui.soundstage_visualizers.scene.campfire": "Fogueira",
+  "gui.soundstage_visualizers.scene.rain": "Janela com chuva",
+  "gui.soundstage_visualizers.scene.city": "Luzes da cidade",
+  "gui.soundstage_visualizers.scene.drive": "Estrada à noite",
+  "gui.soundstage_visualizers.scene.route": "Rota estelar",
+  "gui.soundstage_visualizers.scene.fireworks": "Fogos de artifício",
+  "gui.soundstage_visualizers.scene.lanterns": "Lanternas",
+  "gui.soundstage_visualizers.scene.tunnel": "Túnel",
+  "gui.soundstage_visualizers.scene.ridges": "Cristas",
+  "gui.soundstage_visualizers.scene.scope": "Vectorscópio",
+  "gui.soundstage_visualizers.scene.osc": "Osciloscópio",
+  "gui.soundstage_visualizers.scene.fall": "Cascata"
+}

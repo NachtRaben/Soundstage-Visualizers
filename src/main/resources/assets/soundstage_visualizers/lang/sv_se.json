@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Gloria",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-vägg",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Fyr",
+  "gui.soundstage_visualizers.scene.aurora": "Norrsken",
+  "gui.soundstage_visualizers.scene.campfire": "Lägereld",
+  "gui.soundstage_visualizers.scene.rain": "Regnigt fönster",
+  "gui.soundstage_visualizers.scene.city": "Stadsljus",
+  "gui.soundstage_visualizers.scene.drive": "Nattkörning",
+  "gui.soundstage_visualizers.scene.route": "Stjärnväg",
+  "gui.soundstage_visualizers.scene.fireworks": "Fyrverkerier",
+  "gui.soundstage_visualizers.scene.lanterns": "Lyktor",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunnel",
+  "gui.soundstage_visualizers.scene.ridges": "Bergskammar",
+  "gui.soundstage_visualizers.scene.scope": "Vektorskop",
+  "gui.soundstage_visualizers.scene.osc": "Oscilloskop",
+  "gui.soundstage_visualizers.scene.fall": "Vattenfall"
+}

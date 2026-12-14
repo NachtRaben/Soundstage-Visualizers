@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "光暈",
+  "gui.soundstage_visualizers.scene.led_wall": "LED 牆",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "燈塔",
+  "gui.soundstage_visualizers.scene.aurora": "極光",
+  "gui.soundstage_visualizers.scene.campfire": "營火",
+  "gui.soundstage_visualizers.scene.rain": "雨窗",
+  "gui.soundstage_visualizers.scene.city": "城市燈火",
+  "gui.soundstage_visualizers.scene.drive": "夜間駕駛",
+  "gui.soundstage_visualizers.scene.route": "星途",
+  "gui.soundstage_visualizers.scene.fireworks": "煙火",
+  "gui.soundstage_visualizers.scene.lanterns": "燈籠",
+  "gui.soundstage_visualizers.scene.tunnel": "隧道",
+  "gui.soundstage_visualizers.scene.ridges": "山稜",
+  "gui.soundstage_visualizers.scene.scope": "向量示波器",
+  "gui.soundstage_visualizers.scene.osc": "示波器",
+  "gui.soundstage_visualizers.scene.fall": "瀑布圖"
+}

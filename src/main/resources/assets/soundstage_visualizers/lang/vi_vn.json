@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Vầng sáng",
+  "gui.soundstage_visualizers.scene.led_wall": "Tường LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Ngọn hải đăng",
+  "gui.soundstage_visualizers.scene.aurora": "Cực quang",
+  "gui.soundstage_visualizers.scene.campfire": "Lửa trại",
+  "gui.soundstage_visualizers.scene.rain": "Cửa sổ ngày mưa",
+  "gui.soundstage_visualizers.scene.city": "Đèn thành phố",
+  "gui.soundstage_visualizers.scene.drive": "Lái xe ban đêm",
+  "gui.soundstage_visualizers.scene.route": "Hành trình theo sao",
+  "gui.soundstage_visualizers.scene.fireworks": "Pháo hoa",
+  "gui.soundstage_visualizers.scene.lanterns": "Đèn lồng",
+  "gui.soundstage_visualizers.scene.tunnel": "Đường hầm",
+  "gui.soundstage_visualizers.scene.ridges": "Rặng núi",
+  "gui.soundstage_visualizers.scene.scope": "Vectorscope",
+  "gui.soundstage_visualizers.scene.osc": "Máy hiện sóng",
+  "gui.soundstage_visualizers.scene.fall": "Thác nước"
+}

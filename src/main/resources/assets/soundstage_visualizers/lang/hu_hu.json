@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Fénykör",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-fal",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Világítótorony",
+  "gui.soundstage_visualizers.scene.aurora": "Sarki fény",
+  "gui.soundstage_visualizers.scene.campfire": "Tábortűz",
+  "gui.soundstage_visualizers.scene.rain": "Esős ablak",
+  "gui.soundstage_visualizers.scene.city": "Városi fények",
+  "gui.soundstage_visualizers.scene.drive": "Éjszakai autózás",
+  "gui.soundstage_visualizers.scene.route": "Csillagút",
+  "gui.soundstage_visualizers.scene.fireworks": "Tűzijáték",
+  "gui.soundstage_visualizers.scene.lanterns": "Lámpások",
+  "gui.soundstage_visualizers.scene.tunnel": "Alagút",
+  "gui.soundstage_visualizers.scene.ridges": "Gerincek",
+  "gui.soundstage_visualizers.scene.scope": "Vektorszkóp",
+  "gui.soundstage_visualizers.scene.osc": "Oszcilloszkóp",
+  "gui.soundstage_visualizers.scene.fall": "Vízesés"
+}

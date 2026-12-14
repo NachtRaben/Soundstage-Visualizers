@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Sädekehä",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-seinä",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Majakka",
+  "gui.soundstage_visualizers.scene.aurora": "Revontulet",
+  "gui.soundstage_visualizers.scene.campfire": "Nuotio",
+  "gui.soundstage_visualizers.scene.rain": "Sateinen ikkuna",
+  "gui.soundstage_visualizers.scene.city": "Kaupungin valot",
+  "gui.soundstage_visualizers.scene.drive": "Yöajo",
+  "gui.soundstage_visualizers.scene.route": "Tähtireitti",
+  "gui.soundstage_visualizers.scene.fireworks": "Ilotulitus",
+  "gui.soundstage_visualizers.scene.lanterns": "Lyhdyt",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunneli",
+  "gui.soundstage_visualizers.scene.ridges": "Harjanteet",
+  "gui.soundstage_visualizers.scene.scope": "Vektoriskooppi",
+  "gui.soundstage_visualizers.scene.osc": "Oskilloskooppi",
+  "gui.soundstage_visualizers.scene.fall": "Vesiputous"
+}

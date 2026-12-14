@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Ореол",
+  "gui.soundstage_visualizers.scene.led_wall": "Светодиодная стена",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Маяк",
+  "gui.soundstage_visualizers.scene.aurora": "Северное сияние",
+  "gui.soundstage_visualizers.scene.campfire": "Костёр",
+  "gui.soundstage_visualizers.scene.rain": "Дождь за окном",
+  "gui.soundstage_visualizers.scene.city": "Огни города",
+  "gui.soundstage_visualizers.scene.drive": "Ночная дорога",
+  "gui.soundstage_visualizers.scene.route": "Звёздный путь",
+  "gui.soundstage_visualizers.scene.fireworks": "Фейерверк",
+  "gui.soundstage_visualizers.scene.lanterns": "Фонарики",
+  "gui.soundstage_visualizers.scene.tunnel": "Туннель",
+  "gui.soundstage_visualizers.scene.ridges": "Хребты",
+  "gui.soundstage_visualizers.scene.scope": "Вектороскоп",
+  "gui.soundstage_visualizers.scene.osc": "Осциллограф",
+  "gui.soundstage_visualizers.scene.fall": "Водопад"
+}

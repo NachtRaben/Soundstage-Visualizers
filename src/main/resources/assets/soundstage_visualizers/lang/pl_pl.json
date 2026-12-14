@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Aureola",
+  "gui.soundstage_visualizers.scene.led_wall": "Ściana LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Latarnia morska",
+  "gui.soundstage_visualizers.scene.aurora": "Zorza polarna",
+  "gui.soundstage_visualizers.scene.campfire": "Ognisko",
+  "gui.soundstage_visualizers.scene.rain": "Deszczowe okno",
+  "gui.soundstage_visualizers.scene.city": "Światła miasta",
+  "gui.soundstage_visualizers.scene.drive": "Nocna jazda",
+  "gui.soundstage_visualizers.scene.route": "Gwiezdny szlak",
+  "gui.soundstage_visualizers.scene.fireworks": "Fajerwerki",
+  "gui.soundstage_visualizers.scene.lanterns": "Lampiony",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunel",
+  "gui.soundstage_visualizers.scene.ridges": "Grzbiety",
+  "gui.soundstage_visualizers.scene.scope": "Wektoroskop",
+  "gui.soundstage_visualizers.scene.osc": "Oscyloskop",
+  "gui.soundstage_visualizers.scene.fall": "Wodospad"
+}

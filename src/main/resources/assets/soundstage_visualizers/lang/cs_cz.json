@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "LED stěna",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Maják",
+  "gui.soundstage_visualizers.scene.aurora": "Polární záře",
+  "gui.soundstage_visualizers.scene.campfire": "Táborák",
+  "gui.soundstage_visualizers.scene.rain": "Deštivé okno",
+  "gui.soundstage_visualizers.scene.city": "Světla města",
+  "gui.soundstage_visualizers.scene.drive": "Noční jízda",
+  "gui.soundstage_visualizers.scene.route": "Hvězdná cesta",
+  "gui.soundstage_visualizers.scene.fireworks": "Ohňostroj",
+  "gui.soundstage_visualizers.scene.lanterns": "Lucerny",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunel",
+  "gui.soundstage_visualizers.scene.ridges": "Hřebeny",
+  "gui.soundstage_visualizers.scene.scope": "Vektoroskop",
+  "gui.soundstage_visualizers.scene.osc": "Osciloskop",
+  "gui.soundstage_visualizers.scene.fall": "Vodopád"
+}

@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halou",
+  "gui.soundstage_visualizers.scene.led_wall": "Perete LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Far",
+  "gui.soundstage_visualizers.scene.aurora": "Aurora",
+  "gui.soundstage_visualizers.scene.campfire": "Foc de tabără",
+  "gui.soundstage_visualizers.scene.rain": "Fereastră cu ploaie",
+  "gui.soundstage_visualizers.scene.city": "Luminile orașului",
+  "gui.soundstage_visualizers.scene.drive": "Drum de noapte",
+  "gui.soundstage_visualizers.scene.route": "Drum printre stele",
+  "gui.soundstage_visualizers.scene.fireworks": "Artificii",
+  "gui.soundstage_visualizers.scene.lanterns": "Felinare",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunel",
+  "gui.soundstage_visualizers.scene.ridges": "Creste",
+  "gui.soundstage_visualizers.scene.scope": "Vectorscop",
+  "gui.soundstage_visualizers.scene.osc": "Osciloscop",
+  "gui.soundstage_visualizers.scene.fall": "Cascadă"
+}

@@ -1,0 +1,20 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "Apache-2.0"
+
+[[mods]]
+modId = "soundstage_visualizers"
+version = "${version}"
+displayName = "Soundstage Visualizers"
+authors = "NachtRaben"
+displayTest = "IGNORE_ALL_VERSION"
+description = '''
+Seventeen animated scenes for Soundstage's displays while they play music without a picture.
+'''
+
+[[dependencies.soundstage_visualizers]]
+modId = "soundstage"
+mandatory = true
+versionRange = "[1.1.0,2.0.0-alpha)"
+ordering = "AFTER"
+side = "BOTH"

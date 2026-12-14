@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "soundstage_visualizers",
+  "version": "${version}",
+  "name": "Soundstage Visualizers",
+  "description": "Seventeen animated scenes for Soundstage's displays while they play music without a picture.",
+  "authors": ["NachtRaben"],
+  "license": "Apache-2.0",
+  "environment": "client",
+  "depends": {
+    "soundstage": ">=1.1.0 <2.0.0-0"
+  }
+}

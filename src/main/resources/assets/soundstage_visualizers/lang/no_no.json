@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "LED-vegg",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Fyrtårn",
+  "gui.soundstage_visualizers.scene.aurora": "Nordlys",
+  "gui.soundstage_visualizers.scene.campfire": "Bål",
+  "gui.soundstage_visualizers.scene.rain": "Regnfullt vindu",
+  "gui.soundstage_visualizers.scene.city": "Bylys",
+  "gui.soundstage_visualizers.scene.drive": "Nattkjøring",
+  "gui.soundstage_visualizers.scene.route": "Stjernerute",
+  "gui.soundstage_visualizers.scene.fireworks": "Fyrverkeri",
+  "gui.soundstage_visualizers.scene.lanterns": "Lykter",
+  "gui.soundstage_visualizers.scene.tunnel": "Tunnel",
+  "gui.soundstage_visualizers.scene.ridges": "Fjellrygger",
+  "gui.soundstage_visualizers.scene.scope": "Vektorskop",
+  "gui.soundstage_visualizers.scene.osc": "Oscilloskop",
+  "gui.soundstage_visualizers.scene.fall": "Fossefall"
+}

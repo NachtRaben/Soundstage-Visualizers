@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "ハロー",
+  "gui.soundstage_visualizers.scene.led_wall": "LED ウォール",
+  "gui.soundstage_visualizers.scene.hifi": "ハイファイ",
+  "gui.soundstage_visualizers.scene.lighthouse": "灯台",
+  "gui.soundstage_visualizers.scene.aurora": "オーロラ",
+  "gui.soundstage_visualizers.scene.campfire": "キャンプファイヤー",
+  "gui.soundstage_visualizers.scene.rain": "雨の窓",
+  "gui.soundstage_visualizers.scene.city": "街の灯",
+  "gui.soundstage_visualizers.scene.drive": "ナイトドライブ",
+  "gui.soundstage_visualizers.scene.route": "星の航路",
+  "gui.soundstage_visualizers.scene.fireworks": "花火",
+  "gui.soundstage_visualizers.scene.lanterns": "ランタン",
+  "gui.soundstage_visualizers.scene.tunnel": "トンネル",
+  "gui.soundstage_visualizers.scene.ridges": "尾根",
+  "gui.soundstage_visualizers.scene.scope": "ベクトルスコープ",
+  "gui.soundstage_visualizers.scene.osc": "オシロスコープ",
+  "gui.soundstage_visualizers.scene.fall": "ウォーターフォール"
+}

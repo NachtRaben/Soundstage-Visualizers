@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "헤일로",
+  "gui.soundstage_visualizers.scene.led_wall": "LED 월",
+  "gui.soundstage_visualizers.scene.hifi": "하이파이",
+  "gui.soundstage_visualizers.scene.lighthouse": "등대",
+  "gui.soundstage_visualizers.scene.aurora": "오로라",
+  "gui.soundstage_visualizers.scene.campfire": "모닥불",
+  "gui.soundstage_visualizers.scene.rain": "비 오는 창",
+  "gui.soundstage_visualizers.scene.city": "도시의 불빛",
+  "gui.soundstage_visualizers.scene.drive": "밤 드라이브",
+  "gui.soundstage_visualizers.scene.route": "별의 항로",
+  "gui.soundstage_visualizers.scene.fireworks": "불꽃놀이",
+  "gui.soundstage_visualizers.scene.lanterns": "등불",
+  "gui.soundstage_visualizers.scene.tunnel": "터널",
+  "gui.soundstage_visualizers.scene.ridges": "산등성이",
+  "gui.soundstage_visualizers.scene.scope": "벡터스코프",
+  "gui.soundstage_visualizers.scene.osc": "오실로스코프",
+  "gui.soundstage_visualizers.scene.fall": "워터폴"
+}

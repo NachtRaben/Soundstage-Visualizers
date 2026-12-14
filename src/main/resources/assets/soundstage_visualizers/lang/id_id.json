@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Halo",
+  "gui.soundstage_visualizers.scene.led_wall": "Dinding LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Mercusuar",
+  "gui.soundstage_visualizers.scene.aurora": "Aurora",
+  "gui.soundstage_visualizers.scene.campfire": "Api Unggun",
+  "gui.soundstage_visualizers.scene.rain": "Jendela Berhujan",
+  "gui.soundstage_visualizers.scene.city": "Lampu Kota",
+  "gui.soundstage_visualizers.scene.drive": "Berkendara Malam",
+  "gui.soundstage_visualizers.scene.route": "Rute Bintang",
+  "gui.soundstage_visualizers.scene.fireworks": "Kembang Api",
+  "gui.soundstage_visualizers.scene.lanterns": "Lentera",
+  "gui.soundstage_visualizers.scene.tunnel": "Terowongan",
+  "gui.soundstage_visualizers.scene.ridges": "Punggungan",
+  "gui.soundstage_visualizers.scene.scope": "Vektorskop",
+  "gui.soundstage_visualizers.scene.osc": "Osiloskop",
+  "gui.soundstage_visualizers.scene.fall": "Air Terjun"
+}

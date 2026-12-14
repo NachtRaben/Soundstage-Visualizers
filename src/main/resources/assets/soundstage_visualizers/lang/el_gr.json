@@ -1,0 +1,19 @@
+{
+  "gui.soundstage_visualizers.scene.halo": "Άλως",
+  "gui.soundstage_visualizers.scene.led_wall": "Τοίχος LED",
+  "gui.soundstage_visualizers.scene.hifi": "Hi-Fi",
+  "gui.soundstage_visualizers.scene.lighthouse": "Φάρος",
+  "gui.soundstage_visualizers.scene.aurora": "Σέλας",
+  "gui.soundstage_visualizers.scene.campfire": "Φωτιά κατασκήνωσης",
+  "gui.soundstage_visualizers.scene.rain": "Βροχερό παράθυρο",
+  "gui.soundstage_visualizers.scene.city": "Φώτα πόλης",
+  "gui.soundstage_visualizers.scene.drive": "Νυχτερινή οδήγηση",
+  "gui.soundstage_visualizers.scene.route": "Αστρική διαδρομή",
+  "gui.soundstage_visualizers.scene.fireworks": "Πυροτεχνήματα",
+  "gui.soundstage_visualizers.scene.lanterns": "Φανάρια",
+  "gui.soundstage_visualizers.scene.tunnel": "Τούνελ",
+  "gui.soundstage_visualizers.scene.ridges": "Κορυφογραμμές",
+  "gui.soundstage_visualizers.scene.scope": "Διανυσματοσκόπιο",
+  "gui.soundstage_visualizers.scene.osc": "Παλμογράφος",
+  "gui.soundstage_visualizers.scene.fall": "Καταρράκτης"
+}
